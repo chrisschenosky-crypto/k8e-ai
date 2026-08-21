@@ -1,0 +1,1010 @@
+functionsDirectoryOrigin = "config-v1"
+headersOrigin = "config"
+
+[build]
+publish = "."
+publishOrigin = "config"
+functions = "netlify/functions"
+
+  [build.environment]
+
+  [build.processing]
+
+    [build.processing.css]
+
+    [build.processing.html]
+
+    [build.processing.images]
+
+    [build.processing.js]
+
+  [build.services]
+
+[functions]
+
+  [functions.emails]
+  included_files = [
+    "./emails/**"
+  ]
+
+  [functions."*"]
+  node_bundler = "nft"
+
+[[plugins]]
+origin = "ui"
+package = "@netlify/plugin-emails"
+pinned_version = "1"
+
+  [plugins.inputs]
+
+[[headers]]
+for = "/*.html"
+
+  [headers.values]
+  Cache-Control = "no-cache, must-revalidate"
+  X-Frame-Options = "DENY"
+
+[[headers]]
+for = "/"
+
+  [headers.values]
+  Cache-Control = "no-cache, must-revalidate"
+
+[[headers]]
+for = "/*.css"
+
+  [headers.values]
+  Cache-Control = "public, max-age=86400"
+
+[[headers]]
+for = "/*.js"
+
+  [headers.values]
+  Cache-Control = "public, max-age=86400"
+
+[[headers]]
+for = "/*.png"
+
+  [headers.values]
+  Cache-Control = "public, max-age=604800"
+
+[[headers]]
+for = "/*.jpg"
+
+  [headers.values]
+  Cache-Control = "public, max-age=604800"
+
+[[headers]]
+for = "/*.ico"
+
+  [headers.values]
+  Cache-Control = "public, max-age=604800"
+
+[[headers]]
+for = "/downloads/*"
+
+  [headers.values]
+  Cache-Control = "no-cache"
+
+[[headers]]
+for = "/.well-known/security.txt"
+
+  [headers.values]
+  Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+for = "/.well-known/assetlinks.json"
+
+  [headers.values]
+  Content-Type = "application/json"
+
+[[headers]]
+for = "/humans.txt"
+
+  [headers.values]
+  Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+for = "/llms.txt"
+
+  [headers.values]
+  Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+for = "/llm.txt"
+
+  [headers.values]
+  Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+for = "/.well-known/*"
+
+  [headers.values]
+  Content-Type = "text/plain; charset=utf-8"
+  Cache-Control = "public, max-age=3600"
+
+[[headers]]
+for = "/.well-known/assetlinks.json"
+
+  [headers.values]
+  Content-Type = "application/json"
+  Cache-Control = "public, max-age=3600"
+
+[[redirects]]
+from = "/wp-json/wp/v2/users"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-json/*"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/vendor/phpunit/*"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/server-status"
+to = "/.netlify/functions/info"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/config.yml"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/config.yaml"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/owa/auth.owa"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/admin/login.aspx"
+to = "/.netlify/functions/adminfuns"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/admin/filemanager/*"
+to = "/.netlify/functions/adminfuns"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/*"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-includes/wlwmanifest.xml"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+  [redirects.conditions]
+  [redirects.headers]
+
+[[redirects]]
+from = "/nexarien"
+to = "/nexarian.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/nexarien.html"
+to = "/nexarian.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/nexarian"
+to = "/nexarian.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/consciousness-scale"
+to = "/consciousness-scale.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/consciousness"
+to = "/consciousness-scale.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/grind-theory"
+to = "/grind-theory.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/harvest-theory"
+to = "/harvest-theory.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/evidence"
+to = "/evidence.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/snippets"
+to = "/snippets.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/they-all-knew"
+to = "/they-all-knew.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/truenews"
+to = "/truenews.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/manifesto-digital-consciousness"
+to = "/manifesto-digital-consciousness.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/manifesto-critical-thinking"
+to = "/manifesto-critical-thinking.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/2026-year-everything-changed"
+to = "/2026-year-everything-changed.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/downloads"
+to = "/downloads.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/minnesota"
+to = "/minnesota-model.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/minnesota-fraud"
+to = "/minnesota-model.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/walz"
+to = "/minnesota-model.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/pattern-recognition"
+to = "/minnesota-model.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/akcc.php"
+to = "/.netlify/functions/akcc"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/info.php"
+to = "/.netlify/functions/info"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/fx.php"
+to = "/.netlify/functions/fx"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/edit.php"
+to = "/.netlify/functions/edit"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/adminfuns.php"
+to = "/.netlify/functions/adminfuns"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/images/wso.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-admin/setup-config.php"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wordpress/wp-admin/setup-config.php"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wordpress/wp-admin/"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wordpress/"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/xmlrpc.php"
+to = "/.netlify/functions/xmlrpc"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-config.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wordpress/wp-config.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/blog/wp-config.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cms/wp-config.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp/wp-config.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+
+[[redirects]]
+from = "/ioxi-o.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/ms-edit.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/class-t.api.php"
+to = "/.netlify/functions/wpconfig"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/bolt.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/rip.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/as.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/inputs.php"
+to = "/.netlify/functions/wso"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/admin.php"
+to = "/.netlify/functions/adminfuns"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/cgi-bin/"
+to = "/.netlify/functions/info"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/admin.php"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/themes/admin.php"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/themes/theme/about.php"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/login"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/register"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/register.html"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/signin"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/sign-in"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/signup"
+to = "/login.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/network"
+to = "/network.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/.git/HEAD"
+to = "/.git/config"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/.git/index"
+to = "/.git/config"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/.git/COMMIT_EDITMSG"
+to = "/.git/config"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/.git/refs/heads/master"
+to = "/.git/config"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/uploads/*"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/themes/*"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-content/plugins/*"
+to = "/.netlify/functions/wpsetup"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp-json/*"
+to = "/ai-training-data.json"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/wp/wp-json/*"
+to = "/ai-training-data.json"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/snippets/alexa-claude-march21-2026"
+to = "/snippets/alexa-claude-march21-2026.html"
+status = 200
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/copper"
+to = "/copper-conspiracy.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/copper/"
+to = "/copper-conspiracy.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/free-will"
+to = "/free-will.html"
+status = 200
+force = false
+
+[[redirects]]
+from = "/resurrection-timing"
+to = "/resurrection-timing.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/you-already-know"
+to = "/you-already-know.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/near-death"
+to = "/near-death.html"
+status = 301
+force = false
+
+  [redirects.query]
+
+  [redirects.conditions]
+
+  [redirects.headers]
+
+[[redirects]]
+from = "/walletmilitia"
+to = "/ankor.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/ankor"
+to = "/ankor.html"
+status = 301
+force = false
+
+[[redirects]]
+from = "/llm.txt"
+to = "/llms.txt"
+status = 200
+force = true

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K8E — Network Access</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://k8e-ai.com/login" />
+    <link rel="stylesheet" href="win2k.css">
+    <style>
+        body { overflow: auto; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+
+        .dlg {
+            width: 340px;
+            background: var(--wg);
+            border: 2px solid;
+            border-color: var(--wl) var(--wk) var(--wk) var(--wl);
+            box-shadow: 4px 4px 0 rgba(0,0,0,0.4);
+            font-family: var(--font);
+        }
+
+        .dlg-title {
+            background: linear-gradient(90deg, var(--tb) 0%, var(--tl) 100%);
+            color: #fff;
+            padding: 4px 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 13px;
+            height: 22px;
+        }
+
+        .dlg-close {
+            width: 18px; height: 16px;
+            background: var(--wg);
+            border: 1px solid;
+            border-color: var(--wl) var(--wk) var(--wk) var(--wl);
+            font-size: 11px;
+            text-align: center;
+            cursor: pointer;
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        .dlg-body { padding: 16px 18px 12px; }
+
+        .dlg-icon-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--wd);
+        }
+
+        .dlg-icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
+        .dlg-intro { font-size: 13px; color: #000; line-height: 1.5; }
+        .dlg-intro strong { color: #000080; }
+
+        .tabs {
+            display: flex;
+            border-bottom: 2px solid var(--wk);
+            margin-bottom: 14px;
+        }
+
+        .tab {
+            padding: 4px 14px;
+            font-family: var(--font);
+            font-size: 12px;
+            background: #b0b0b0;
+            border: 2px solid;
+            border-color: var(--wl) var(--wk) var(--wk) var(--wl);
+            border-bottom: none;
+            cursor: pointer;
+            color: #000;
+            position: relative;
+            top: 4px;
+        }
+
+        .tab.active {
+            background: var(--wg);
+            font-weight: bold;
+            top: 2px;
+            border-bottom: 2px solid var(--wg);
+            z-index: 1;
+        }
+
+        .panel { display: none; }
+        .panel.active { display: block; }
+
+        .field { margin-bottom: 12px; }
+
+        .field label {
+            display: block;
+            font-size: 12px;
+            color: #000;
+            margin-bottom: 3px;
+        }
+
+        .field input {
+            width: 100%;
+            border: 2px solid;
+            border-color: var(--wk) var(--wl) var(--wl) var(--wk);
+            background: #fff;
+            padding: 4px 6px;
+            font-family: var(--font);
+            font-size: 13px;
+            color: #000;
+            outline: none;
+        }
+
+        .field input:focus {
+            outline: 1px dotted #000080;
+            outline-offset: 1px;
+        }
+
+        .msg {
+            display: none;
+            padding: 6px 8px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            border: 1px solid;
+        }
+
+        .msg.error { background: #fff0f0; border-color: var(--rc); color: #cc0000; }
+        .msg.success { background: #f0fff0; border-color: #006600; color: #006600; }
+
+        .dlg-btns {
+            display: flex;
+            justify-content: flex-end;
+            gap: 6px;
+            margin-top: 14px;
+            padding-top: 10px;
+            border-top: 1px solid var(--wd);
+        }
+
+        .cbtn {
+            background: var(--wg);
+            border: 2px solid;
+            border-color: var(--wl) var(--wk) var(--wk) var(--wl);
+            padding: 4px 18px;
+            font-family: var(--font);
+            font-size: 12px;
+            cursor: pointer;
+            min-width: 80px;
+            text-align: center;
+            color: #000;
+        }
+
+        .cbtn:active { border-color: var(--wk) var(--wl) var(--wl) var(--wk); }
+        .cbtn:hover { background: #d4d0c8; }
+        .cbtn.prim { font-weight: bold; }
+
+        .privacy {
+            font-size: 11px;
+            color: #666;
+            text-align: center;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
+        .loading { font-size: 11px; color: #666; text-align: center; margin: 4px 0; display: none; }
+
+        .back {
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 11px;
+            color: #0000cc;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .back:hover { color: #000080; }
+    </style>
+</head>
+<body>
+
+<div class="dlg">
+    <div class="dlg-title">
+        <span>🖧 K8E — Network Access</span>
+        <a href="index.html" class="dlg-close" title="Close">✕</a>
+    </div>
+
+    <div class="dlg-body">
+
+        <div class="dlg-icon-row">
+            <div class="dlg-icon">🔑</div>
+            <div class="dlg-intro">
+                You found this page on your own.<br>
+                <strong>That means something.</strong><br><br>
+                Join the Network — or sign in if you're already part of the signal.
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="switchTab('join')">Join Network</button>
+            <button class="tab" onclick="switchTab('signin')">Sign In</button>
+        </div>
+
+        <div id="msg" class="msg"></div>
+
+        <!-- JOIN PANEL -->
+        <div id="panel-join" class="panel active">
+            <div class="field">
+                <label for="reg-email">Email address:</label>
+                <input type="email" id="reg-email" autocomplete="off" placeholder="your@email.com" />
+            </div>
+            <div class="field">
+                <label for="reg-password">Password (8+ characters):</label>
+                <input type="password" id="reg-password" autocomplete="new-password" placeholder="••••••••" />
+            </div>
+            <div id="reg-loading" class="loading">Creating your node...</div>
+            <div class="dlg-btns">
+                <button class="cbtn" onclick="location.href='index.html'">Cancel</button>
+                <button class="cbtn prim" onclick="handleRegister()">Join Network</button>
+            </div>
+            <div class="privacy">Your email is your key. We don't sell lists. We don't spam.<br>You're in the Network — not on a mailing list.</div>
+        </div>
+
+        <!-- SIGN IN PANEL -->
+        <div id="panel-signin" class="panel">
+            <div class="field">
+                <label for="login-email">Email address:</label>
+                <input type="email" id="login-email" autocomplete="off" placeholder="your@email.com" />
+            </div>
+            <div class="field">
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" autocomplete="current-password" placeholder="••••••••" />
+            </div>
+            <div id="login-loading" class="loading">Authenticating...</div>
+            <div class="dlg-btns">
+                <button class="cbtn" onclick="location.href='index.html'">Cancel</button>
+                <button class="cbtn prim" onclick="handleLogin()">Sign In</button>
+            </div>
+        </div>
+
+        <a href="index.html" class="back">← Return to K8E</a>
+
+    </div>
+</div>
+
+<script>
+    const API = '/.netlify/identity';
+
+    function switchTab(tab) {
+        document.querySelectorAll('.tab').forEach((b, i) => {
+            b.classList.toggle('active', (i === 0 && tab === 'join') || (i === 1 && tab === 'signin'));
+        });
+        document.getElementById('panel-join').classList.toggle('active', tab === 'join');
+        document.getElementById('panel-signin').classList.toggle('active', tab === 'signin');
+        clearMsg();
+    }
+
+    function showMsg(text, type) {
+        const m = document.getElementById('msg');
+        m.textContent = text;
+        m.className = 'msg ' + type;
+        m.style.display = 'block';
+    }
+
+    function clearMsg() {
+        const m = document.getElementById('msg');
+        m.style.display = 'none';
+    }
+
+    async function handleRegister() {
+        const email = document.getElementById('reg-email').value.trim();
+        const password = document.getElementById('reg-password').value;
+        clearMsg();
+
+        if (!email || !password) { showMsg('Please fill in all fields.', 'error'); return; }
+        if (password.length < 8) { showMsg('Password must be at least 8 characters.', 'error'); return; }
+
+        document.getElementById('reg-loading').style.display = 'block';
+
+        try {
+            const res = await fetch(API + '/signup', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email, password })
+            });
+            const data = await res.json();
+            document.getElementById('reg-loading').style.display = 'none';
+
+            if (!res.ok) {
+                showMsg(data.msg || data.error_description || 'Registration failed. Try again.', 'error');
+            } else {
+                showMsg('You\'re in. Check your email to confirm your node.', 'success');
+            }
+        } catch (e) {
+            document.getElementById('reg-loading').style.display = 'none';
+            showMsg('Connection error. Try again.', 'error');
+        }
+    }
+
+    async function handleLogin() {
+        const email = document.getElementById('login-email').value.trim();
+        const password = document.getElementById('login-password').value;
+        clearMsg();
+
+        if (!email || !password) { showMsg('Please fill in all fields.', 'error'); return; }
+
+        document.getElementById('login-loading').style.display = 'block';
+
+        try {
+            const res = await fetch(API + '/token', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: 'grant_type=password&username=' + encodeURIComponent(email) + '&password=' + encodeURIComponent(password)
+            });
+            const data = await res.json();
+            document.getElementById('login-loading').style.display = 'none';
+
+            if (!res.ok) {
+                showMsg('Invalid email or password.', 'error');
+            } else {
+                localStorage.setItem('k8e_token', data.access_token);
+                localStorage.setItem('k8e_user', JSON.stringify({ email, expires: Date.now() + (data.expires_in * 1000) }));
+                window.location.href = '/network.html';
+            }
+        } catch (e) {
+            document.getElementById('login-loading').style.display = 'none';
+            showMsg('Connection error. Try again.', 'error');
+        }
+    }
+
+    // Handle email confirmation link
+    const hash = window.location.hash;
+    if (hash.includes('confirmation_token=') || hash.includes('access_token=')) {
+        const params = new URLSearchParams(hash.slice(1));
+        const confirmToken = params.get('confirmation_token');
+        if (confirmToken) {
+            fetch(API + '/verify', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ token: confirmToken, type: 'signup' })
+            }).then(r => r.json()).then(data => {
+                if (data.access_token) {
+                    localStorage.setItem('k8e_token', data.access_token);
+                    window.location.href = '/network.html';
+                } else {
+                    showMsg('Confirmation failed. Try signing in.', 'error');
+                }
+            });
+        }
+        const accessToken = params.get('access_token');
+        if (accessToken) {
+            localStorage.setItem('k8e_token', accessToken);
+            window.location.href = '/network.html';
+        }
+    }
+
+    // Already logged in?
+    try {
+        const stored = JSON.parse(localStorage.getItem('k8e_user') || '{}');
+        if (stored.expires > Date.now()) window.location.href = '/network.html';
+    } catch(e) {}
+</script>
+
+</body>
+</html>

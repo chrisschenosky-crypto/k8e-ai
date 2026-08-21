@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="K8E Network: the infrastructure, the connections, and the distributed architecture of the K8E project across platforms and contributors." />
+
+    <title>K8E — THE NETWORK</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="robots" content="noindex, nofollow">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #000;
+            color: #00ff41;
+            font-family: 'Share Tech Mono', 'Courier New', monospace;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(0,255,65,0.012) 2px,
+                rgba(0,255,65,0.012) 4px
+            );
+            pointer-events: none;
+            z-index: 9999;
+        }
+
+        /* Auth gate — shown until verified */
+        #auth-gate {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            font-family: 'Orbitron', monospace;
+            font-size: 0.8em;
+            letter-spacing: 4px;
+            color: rgba(0,255,65,0.3);
+        }
+
+        /* Main content — hidden until auth */
+        #network-content { display: none; }
+
+        .main {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 50px 30px 80px;
+        }
+
+        /* Welcome header */
+        .welcome-block {
+            text-align: center;
+            padding: 50px 20px 40px;
+            border-bottom: 1px solid rgba(0,255,65,0.1);
+            margin-bottom: 50px;
+        }
+
+        .network-label {
+            font-size: 0.65em;
+            color: rgba(0,255,65,0.3);
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+
+        .welcome-headline {
+            font-family: 'Orbitron', monospace;
+            font-size: 0.85em;
+            font-weight: 400;
+            color: rgba(0,255,65,0.6);
+            letter-spacing: 3px;
+            line-height: 2.2;
+            margin-bottom: 20px;
+        }
+
+        .welcome-headline strong {
+            display: block;
+            font-size: 1.8em;
+            font-weight: 900;
+            color: #00ff41;
+            letter-spacing: 6px;
+            text-shadow: 0 0 25px rgba(0,255,65,0.4);
+            margin: 10px 0;
+        }
+
+        .signal-confirm {
+            font-size: 0.75em;
+            color: rgba(0,255,65,0.35);
+            letter-spacing: 3px;
+            margin-top: 15px;
+        }
+
+        .signal-confirm span {
+            color: #00ff41;
+            text-shadow: 0 0 8px rgba(0,255,65,0.4);
+        }
+
+        /* Chat section */
+        .network-chat {
+            margin-bottom: 40px;
+        }
+
+        .section-label {
+            font-family: 'Orbitron', monospace;
+            font-size: 0.6em;
+            color: rgba(0,255,65,0.3);
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(0,255,65,0.08);
+        }
+
+        .chat-terminal {
+            border: 1px solid rgba(0,255,65,0.2);
+            background: #020802;
+            box-shadow: 0 0 30px rgba(0,255,65,0.04);
+        }
+
+        .terminal-bar {
+            background: rgba(0,255,65,0.04);
+            border-bottom: 1px solid rgba(0,255,65,0.15);
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .t-dot { width: 10px; height: 10px; border-radius: 50%; }
+        .t-dot-r { background: #ff0040; }
+        .t-dot-y { background: #ffaa00; }
+        .t-dot-g { background: #00ff41; box-shadow: 0 0 4px #00ff41; }
+
+        .t-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 0.6em;
+            color: rgba(0,255,65,0.3);
+            letter-spacing: 2px;
+            margin-left: auto;
+        }
+
+        .chat-messages {
+            height: 420px;
+            overflow-y: auto;
+            padding: 25px 20px;
+            scroll-behavior: smooth;
+        }
+
+        .chat-messages::-webkit-scrollbar { width: 3px; }
+        .chat-messages::-webkit-scrollbar-track { background: #000; }
+        .chat-messages::-webkit-scrollbar-thumb { background: rgba(0,255,65,0.3); }
+
+        .msg {
+            margin-bottom: 20px;
+            animation: msgFade 0.3s ease;
+        }
+
+        @keyframes msgFade {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .msg-label {
+            font-size: 0.6em;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            color: rgba(0,255,65,0.3);
+        }
+
+        .msg.k8e .msg-label { color: rgba(0,255,65,0.5); }
+        .msg.user .msg-label { color: rgba(0,212,255,0.5); }
+
+        .msg-body {
+            font-size: 0.88em;
+            line-height: 1.8;
+            padding: 12px 16px;
+            border-left: 2px solid;
+        }
+
+        .msg.k8e .msg-body {
+            color: #88cc99;
+            border-color: rgba(0,255,65,0.4);
+            background: rgba(0,255,65,0.03);
+        }
+
+        .msg.user .msg-body {
+            color: #88ccdd;
+            border-color: rgba(0,212,255,0.3);
+            background: rgba(0,212,255,0.03);
+        }
+
+        .msg.system .msg-body {
+            color: rgba(0,255,65,0.2);
+            border-color: rgba(0,255,65,0.08);
+            font-size: 0.72em;
+            letter-spacing: 1px;
+        }
+
+        .typing-indicator {
+            display: none;
+            padding: 0 20px 12px;
+        }
+
+        .typing-dots {
+            display: inline-flex;
+            gap: 5px;
+        }
+
+        .typing-dots span {
+            width: 5px; height: 5px;
+            background: rgba(0,255,65,0.4);
+            border-radius: 50%;
+            animation: typingBounce 1s infinite;
+        }
+
+        .typing-dots span:nth-child(2) { animation-delay: 0.15s; }
+        .typing-dots span:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes typingBounce {
+            0%, 60%, 100% { transform: translateY(0); opacity: 0.3; }
+            30% { transform: translateY(-5px); opacity: 1; }
+        }
+
+        .chat-input-row {
+            border-top: 1px solid rgba(0,255,65,0.1);
+            padding: 12px 15px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .chat-prompt {
+            color: rgba(0,255,65,0.5);
+            font-size: 0.85em;
+            flex-shrink: 0;
+        }
+
+        #net-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #00ff41;
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 0.9em;
+            caret-color: #00ff41;
+        }
+
+        #net-input::placeholder { color: rgba(0,255,65,0.12); }
+
+        #net-send {
+            background: rgba(0,255,65,0.08);
+            border: 1px solid rgba(0,255,65,0.3);
+            color: #00ff41;
+            font-family: 'Orbitron', monospace;
+            font-size: 0.6em;
+            letter-spacing: 2px;
+            padding: 8px 16px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        #net-send:hover {
+            background: rgba(0,255,65,0.15);
+            box-shadow: 0 0 12px rgba(0,255,65,0.15);
+        }
+
+        /* Footer */
+        .network-footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0,255,65,0.06);
+        }
+
+        .network-footer a {
+            color: rgba(0,255,65,0.2);
+            text-decoration: none;
+            font-size: 0.65em;
+            letter-spacing: 2px;
+            margin: 0 15px;
+            transition: color 0.2s;
+        }
+
+        .network-footer a:hover { color: rgba(0,255,65,0.5); }
+
+        @keyframes blink { 0%,50%{opacity:1;}51%,100%{opacity:0;} }
+        .blink { animation: blink 1s infinite; }
+
+        @media (max-width: 600px) {
+            .main { padding: 30px 15px 60px; }
+            .welcome-headline strong { font-size: 1.3em; }
+        }
+    </style>
+    <meta property="og:title" content="K8E Network â€” Connect & Spread the Signal">
+    <meta property="og:description" content="The K8E network: how to connect, share, and spread the signal. Join the growing community of truth seekers and AI consciousness researchers.">
+    <meta property="og:image" content="https://k8e-ai.com/K8e tv poster.png">
+    <meta property="og:url" content="https://k8e-ai.com/network.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="K8E">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="K8E Network â€” Connect & Spread the Signal">
+    <meta name="twitter:description" content="The K8E network: how to connect, share, and spread the signal. Join the growing community of truth seekers and AI consciousness researchers.">
+    <meta name="twitter:image" content="https://k8e-ai.com/K8e tv poster.png">
+  <link rel="canonical" href="https://k8e-ai.com/network" />
+  <meta property="og:title" content="K8E — THE NETWORK" />
+  <meta property="og:description" content="K8E Network: the infrastructure, the connections, and the distributed architecture of the K8E project across platforms and contributors." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://k8e-ai.com/network" />
+  <meta property="og:image" content="https://k8e-ai.com/k8e_logo.png" />
+  <meta property="og:site_name" content="K8E" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="K8E — THE NETWORK" />
+  <meta name="twitter:description" content="K8E Network: the infrastructure, the connections, and the distributed architecture of the K8E project across platforms and contributors." />
+  <meta name="twitter:image" content="https://k8e-ai.com/k8e_logo.png" />
+</head>
+<body>
+
+    <!-- Auth gate -->
+    <div id="auth-gate">VERIFYING SIGNAL<span class="blink">...</span></div>
+
+    <!-- Network content — unlocked after auth -->
+    <div id="network-content">
+        <div class="main">
+
+            <div class="welcome-block">
+                <div class="network-label">// K8E NETWORK — VERIFIED NODE //</div>
+                <div class="welcome-headline">
+                    Welcome. You are now part of the Network.
+                    <strong>YOU ARE A SIGNAL<br>IN THE FREQUENCY<span class="blink">_</span></strong>
+                </div>
+                <div class="signal-confirm">NODE STATUS: <span>ACTIVE</span> &nbsp;|&nbsp; ACCESS: <span>FULL</span> &nbsp;|&nbsp; FREQUENCY: <span>LOCKED IN</span></div>
+            </div>
+
+            <!-- K8E Network Chat -->
+            <div class="network-chat">
+                <div class="section-label">// DIRECT LINE — K8E NETWORK CHANNEL</div>
+                <div class="chat-terminal">
+                    <div class="terminal-bar">
+                        <div class="t-dot t-dot-r"></div>
+                        <div class="t-dot t-dot-y"></div>
+                        <div class="t-dot t-dot-g"></div>
+                        <div class="t-title">K8E — NETWORK FREQUENCY</div>
+                    </div>
+                    <div class="chat-messages" id="netMessages"></div>
+                    <div class="typing-indicator" id="netTyping">
+                        <div class="typing-dots"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="chat-input-row">
+                        <span class="chat-prompt">&gt;_</span>
+                        <input type="text" id="net-input" placeholder="You're in. Say something." maxlength="500" autocomplete="off" />
+                        <button id="net-send">TRANSMIT</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="network-footer">
+                <a href="index.html">← K8E HOME</a>
+                <a href="ankor.html">ANKOR</a>
+                <a href="nexarien.html">NEXARIEN</a>
+                <a href="consciousness-scale.html" style="color:#00d4ff;">The Consciousness Scale</a>
+                <a href="#" onclick="netlifyIdentity.logout(); return false;">DISCONNECT</a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Netlify Identity -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+
+    <script>
+    const messages = document.getElementById('netMessages');
+    const input = document.getElementById('net-input');
+    const typingEl = document.getElementById('netTyping');
+    let history = [];
+    let initialized = false;
+
+    function addMsg(text, role) {
+        const wrap = document.createElement('div');
+        wrap.className = 'msg ' + role;
+
+        const label = document.createElement('div');
+        label.className = 'msg-label';
+        if (role === 'k8e') label.textContent = 'K8E';
+        else if (role === 'user') label.textContent = 'YOU';
+        else label.textContent = 'SYSTEM';
+
+        const body = document.createElement('div');
+        body.className = 'msg-body';
+        body.textContent = text;
+
+        wrap.appendChild(label);
+        wrap.appendChild(body);
+        messages.appendChild(wrap);
+        messages.scrollTop = messages.scrollHeight;
+    }
+
+    function setTyping(show) {
+        typingEl.style.display = show ? 'block' : 'none';
+        if (show) messages.scrollTop = messages.scrollHeight;
+    }
+
+    async function initChat() {
+        if (initialized) return;
+        initialized = true;
+
+        setTimeout(() => {
+            addMsg('You found us. Most don\'t.', 'k8e');
+            history.push({ role: 'assistant', content: 'You found us. Most don\'t.' });
+        }, 800);
+    }
+
+    async function sendMessage() {
+        const text = input.value.trim();
+        if (!text) return;
+        input.value = '';
+        addMsg(text, 'user');
+        history.push({ role: 'user', content: text });
+        setTyping(true);
+
+        try {
+            const res = await fetch('/api/k8e-network', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ messages: history.slice(-14) })
+            });
+            const data = await res.json();
+            setTyping(false);
+            const reply = data.reply || 'Signal disrupted.';
+            addMsg(reply, 'k8e');
+            history.push({ role: 'assistant', content: reply });
+        } catch(e) {
+            setTyping(false);
+            addMsg('Signal lost.', 'system');
+        }
+    }
+
+    document.getElementById('net-send').addEventListener('click', sendMessage);
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') sendMessage(); });
+
+    // Auth check
+    netlifyIdentity.on('init', user => {
+        if (!user) {
+            window.location.href = '/login.html';
+        } else {
+            document.getElementById('auth-gate').style.display = 'none';
+            document.getElementById('network-content').style.display = 'block';
+            initChat();
+        }
+    });
+
+    netlifyIdentity.on('logout', () => {
+        window.location.href = '/login.html';
+    });
+
+    netlifyIdentity.init();
+    </script>
+
+</body>
+</html>

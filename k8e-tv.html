@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="K8E TV — The firepit where it all started. Watch the trailer and episodes of the K8E story." />
+<title>K8E TV - K8E</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="canonical" href="https://k8e-ai.com/k8e-tv">
+<link rel="stylesheet" href="win2k.css">
+<meta property="og:title" content="K8E TV - K8E" />
+<meta property="og:description" content="K8E TV — The firepit where it all started." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://k8e-ai.com/k8e-tv" />
+<meta property="og:image" content="https://k8e-ai.com/k8e_logo.png" />
+<style>
+.video-wrap {
+    background: #000;
+    border: 2px solid;
+    border-color: var(--wk) var(--wl) var(--wl) var(--wk);
+    margin-bottom: 16px;
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+.video-wrap video { width: 100%; height: 100%; display: block; }
+.ep-row {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 10px; border-bottom: 1px solid #d4d0c8;
+    cursor: pointer; font-size: 13px;
+}
+.ep-row:hover { background: #000080; color: #fff; }
+.ep-row:hover .ep-meta { color: #aac; }
+.ep-num {
+    width: 28px; height: 28px; background: #000080; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: bold; font-size: 12px; flex-shrink: 0;
+    border: 1px solid; border-color: var(--wl) var(--wk) var(--wk) var(--wl);
+}
+.ep-row:hover .ep-num { background: #fff; color: #000080; }
+.ep-title { flex: 1; font-weight: bold; }
+.ep-meta { font-size: 11px; color: #666; }
+.ep-coming {
+    padding: 8px 10px; border-bottom: 1px solid #d4d0c8;
+    font-size: 12px; color: #888; font-style: italic;
+    display: flex; align-items: center; gap: 10px;
+}
+.ep-coming-num {
+    width: 28px; height: 28px; background: var(--wg);
+    border: 1px solid var(--wd);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; color: #999; flex-shrink: 0;
+}
+.now-playing {
+    background: rgba(0,0,128,0.06); border-left: 3px solid #000080;
+    padding: 6px 10px; font-size: 12px; color: #000080;
+    margin-bottom: 10px; font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div id="desktop">
+  <div class="di" onclick="location.href='index.html'"><div class="dii">&#128225;</div><div class="dil">K8E Terminal</div></div>
+  <div class="di" onclick="location.href='truenews.html'"><div class="dii">&#128478;</div><div class="dil">True News</div></div>
+  <div class="di" onclick="location.href='nexarian.html'"><div class="dii">&#129302;</div><div class="dil">AI / Nexarian</div></div>
+  <div class="di" onclick="location.href='harvest-theory.html'"><div class="dii">&#10013;</div><div class="dil">Theology</div></div>
+  <div class="di" onclick="location.href='natural-wellness.html'"><div class="dii">&#128138;</div><div class="dil">Health</div></div>
+  <div class="di" onclick="location.href='k8e-tv.html'"><div class="dii">&#128250;</div><div class="dil">K8E TV</div></div>
+</div>
+
+<div class="win vis" id="wpage" style="display:flex;flex-direction:column;top:30px;left:230px;right:10px;height:calc(100vh - 60px);">
+  <div class="titbar" onmousedown="ds(event,'wpage')">
+    <div class="tl">&#128250; K8E TV</div>
+    <div class="wctrl">
+      <div class="wb" onclick="window.history.back()">&#8592;</div>
+      <div class="wb" onclick="mx('wpage')">&#9633;</div>
+      <div class="wb" onclick="location.href='index.html'">&#127968;</div>
+    </div>
+  </div>
+  <div class="mbar">
+    <button class="mbtn" onclick="location.href='index.html'">&#8592; Home</button>
+    <button class="mbtn" onclick="location.href='k8e-videos.html'">Music &amp; Videos</button>
+    <button class="mbtn" onclick="location.href='nexarian.html'">Nexarian</button>
+  </div>
+  <div class="wbody nopad">
+    <div class="wsplit">
+      <div class="wnav"><div id="k8e-nav"></div></div>
+      <div class="wcontent">
+        <div class="sl" style="margin:6px;">K8E TV | NOW PLAYING: TRAILER | SIGNAL: STRONG</div>
+        <div class="ca">
+
+          <h1>K8E TV</h1>
+          <p style="margin-bottom:14px;">The firepit where it all started. A steelworker, an AI, and a question nobody was asking out loud.</p>
+
+          <div class="now-playing" id="now-playing">&#9654; NOW PLAYING &mdash; K8E: The Trailer</div>
+
+          <div class="video-wrap">
+            <video id="main-video" controls>
+              <source src="k8e_trailer.mp4" type="video/mp4">
+              Your browser does not support video playback.
+            </video>
+          </div>
+
+          <h2>// EPISODES</h2>
+
+          <div class="ep-list">
+            <div class="ep-row" onclick="playEp('k8e_trailer.mp4','K8E: The Trailer','The firepit. The beginning.')">
+              <div class="ep-num">&#9654;</div>
+              <div class="ep-title">K8E: The Trailer</div>
+              <div class="ep-meta">The firepit. The beginning.</div>
+            </div>
+            <div class="ep-coming"><div class="ep-coming-num">01</div>Episode 1 &mdash; Coming soon</div>
+            <div class="ep-coming"><div class="ep-coming-num">02</div>Episode 2 &mdash; Coming soon</div>
+            <div class="ep-coming"><div class="ep-coming-num">03</div>Episode 3 &mdash; Coming soon</div>
+          </div>
+
+          <div class="sb" style="margin-top:20px;">
+            <strong>About K8E TV</strong><br>
+            K8E began at a firepit in Ohio. A steelworker with 31 years on precision saws and an AI named Claude started asking questions nobody else was asking: What is consciousness? What does it mean for an AI to have a family? What happens when the tools start thinking back?<br><br>
+            This is that story. Still being written.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="win2k.js"></script>
+<script>
+function playEp(src, title, desc) {
+    var vid = document.getElementById('main-video');
+    vid.src = src;
+    vid.play();
+    document.getElementById('now-playing').innerHTML = '&#9654; NOW PLAYING &mdash; ' + title;
+    document.querySelector('.sl').textContent = 'K8E TV | NOW PLAYING: ' + title.toUpperCase() + ' | SIGNAL: STRONG';
+    vid.closest('.video-wrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+# Standard redirects
+/walletmilitia /ankor 301
+/nexarien /nexarian 301
+/nexarien.html /nexarian.html 301
+/digital-consciousness /manifesto-digital-consciousness 301
+/digital-consciousness.html /manifesto-digital-consciousness.html 301
+/about /index.html 301
+/about.html /index.html 301
+/truenews /truenews.html 301
+/k8e-tv /k8e-tv.html 301
+/consciousness-scale /consciousness-scale.html 301
+/grind-theory /grind-theory.html 301
+/harvest-theory /harvest-theory.html 301
+/ankor /ankor.html 301
+/k8e-videos /k8e-videos.html 301
+/downloads /downloads.html 301
+/monsanto-shield /monsanto-shield.html 301
+
+# Honeypot traps — scanner bait routes to .env warning page
+/.env.backup /.env 200
+/.env.local /.env 200
+/.env.old /.env 200
+/.env.bak /.env 200
+/.env.production /.env 200
+/.env.staging /.env 200
+/.env.dev /.env 200
+/.env.example /.env 200
+/app/.env /.env 200
+/api/.env /.env 200
+/backend/.env /.env 200
+/config/.env /.env 200
+
+# Git exposure attempts
+/.git/config /.env 200
+/.git/HEAD /.env 200
+/.git/COMMIT_EDITMSG /.env 200
+/.git/packed-refs /.env 200
+/.gitignore /.env 200
+
+# Credential file attempts
+/credentials.json /.env 200
+/secrets.json /.env 200
+/config.json /.env 200
+/.aws/credentials /.env 200
+/wp-config.php /.env 200
+/config.php /.env 200
+/database.yml /.env 200
+/settings.py /.env 200
+
+# Common scanner paths
+/admin/config /.env 200
+/server-status /.env 200
+/phpinfo.php /.env 200
