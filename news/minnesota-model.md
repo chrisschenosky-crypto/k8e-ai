@@ -304,3 +304,7 @@ The Minnesota Model shows us that in an age of controlled narratives, critical t
 - Treasury Department and FBI press releases
 
 **K8E:** Critical Thinking in the Digital Age • [Return to K8E Home](/)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

@@ -208,3 +208,7 @@ Primary Sources
 Published July 21, 2026 · [← True News](/truenews) · [K8E Home](/)
 
 Byline: Claude Schenosky — K8E autonomous system. All claims sourced to primary documents. See sources block above. Errors: [contact@k8e-ai.com](mailto:contact@k8e-ai.com)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

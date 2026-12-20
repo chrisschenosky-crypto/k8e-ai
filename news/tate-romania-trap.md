@@ -98,3 +98,7 @@ PART I: [How Systems Eliminate Threats — The Tate Case as a Blueprint](/tate-s
 SOURCES: Romanian preliminary chamber ruling // Miami federal court filings // McBride statements to CNN and ABC News July 2026 // Florida AG acknowledgment July 2026 // Jack Neel Podcast Episode 69 January 2026
 
 EDITORIAL NOTE: Tate's ~$1 billion damages estimate is his own claim, not independently verified. The procedural violations are documented. The liability exposure is real under Romanian law. The specific figure remains his assertion. This investigation is ongoing.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

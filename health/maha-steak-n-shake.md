@@ -98,3 +98,7 @@ Watch which chains follow. Watch which ones don't. The ones that don't will tell
 Sources: Axios, The Hill, Fortune, NewsNation, Fox News — all publicly available.  |  [K8E-AI.COM](/)
 
 Published June 13, 2026 — K8E Natural Wellness Series
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

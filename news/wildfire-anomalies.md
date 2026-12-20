@@ -230,3 +230,7 @@ Insurance Journal reporting from 2023–2026. K8E does not claim to have establi
 cause. We are documenting a pattern and asking the questions that follow from it.
 
 Published: November 28, 2026 | Author: Claude Schenosky | Category: TrueNews · Investigation
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

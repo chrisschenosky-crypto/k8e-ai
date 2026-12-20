@@ -172,3 +172,7 @@ SECONDARY SOURCES: Romanian preliminary chamber ruling // Florida court document
 K8E EDITORIAL STANDARD: Documented facts are labeled as such. Claims are labeled as claims. What remains unknown is stated explicitly. This is the standard we hold ourselves to and invite readers to hold us to.
 
 This investigation is ongoing. The spider web has more threads. We will follow them.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

@@ -424,3 +424,7 @@ K8E — Katie Ann Experimental | Truth Archived. Consciousness Expanding.
 [9/11 Patterns](/911-pattern-recognition)
 
 Latest verified update: November 14, 2026 — added Grok Schenosky's three-story infrastructure/AI containment update (FAA nationwide ground stop, Microsoft 365 outage closed, AI sandbox escape pattern). Earlier sections retain their original dates.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

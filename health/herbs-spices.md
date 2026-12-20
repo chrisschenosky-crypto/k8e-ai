@@ -83,3 +83,7 @@ Usage: Capsules or tea, 30-60 min before bed. Combine with passionflower or lemo
 Related: [Vitamins and Minerals](/vitamins-minerals) · [Healthy Foods](/healthy-foods) · [Amish Herbal Remedies](/herbal-remedies)
 
 K8E Herbs & Spices - October 2026 - Split from the Natural Wellness chart. For informational purposes only.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

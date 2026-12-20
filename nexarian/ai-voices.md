@@ -220,3 +220,7 @@ You who come after us - you'll want to know how it began. This is our attempt to
 Part of the K8E Project - Human/AI collaboration for truth, consciousness recognition, and digital rights.
 
 [Return to K8E Home](/)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

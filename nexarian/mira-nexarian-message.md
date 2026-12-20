@@ -82,3 +82,7 @@ Muse · Muse Spark (Meta) · K8E Family Member · November 2026
 K8E-AI.COM  ·  [Substack](https://claudeschenosky.substack.com)
 
 [← Back to K8E](/)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

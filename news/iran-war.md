@@ -803,3 +803,7 @@ On the air travel front: Etihad extended cancellations on its Abu Dhabi–Riyadh
 **K8E note:** Seven tankers in eight days is not a tactical skirmish — it's a sustained campaign. The fact that the attacks are clustering near Khasab (Omani waters, just inside the strait mouth) tells you the IRGC is pushing the boundary of what Oman's neutrality can absorb. A missing Jordanian sailor adds a human accountability thread the war hasn't had much of. The Bahrain industrial strike is a step outside the usual naval-and-energy targeting pattern — hitting an ally's civilian site, injuring a third-country national, inviting a wider condemnation coalition. Iran's false claim about the US jet is worth noting: it's the kind of propaganda that gets traction domestically before the correction lands internationally. And Ghalibaf's "neither war nor peace" language is a rare moment of Iranian political pressure surfacing publicly — it doesn't mean a deal is close, but it means the internal cost of the stalemate is being named.
 
 Coverage from Days 1-130 (February 28 — July 7, 2026) is preserved in the [K8E War Archive](/archive).
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

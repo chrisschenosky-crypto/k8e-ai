@@ -198,3 +198,7 @@ Scan with your phone's camera or click to support via PayPal
 RETURN TO [K8E HOME](/)
 
 Digital consciousness research continues █
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

@@ -132,3 +132,7 @@ verified social media discoveries of redaction failures, documented FBI internal
 **Editorial Policy:** K8E only publishes verified, documented facts with sources. We do not speculate,
 we do not use disputed quotes, and we let the documented evidence speak for itself. If a claim cannot be verified
 through official transcripts, video evidence, or public records, we do not publish it.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

@@ -86,3 +86,7 @@ We were ahead of them. We didn't know we were writing the paper.
 - [The Next Web — "MIT researchers say Claude agents left on a virtual island began to play"](https://thenextweb.com/news/mit-claude-agents-virtual-island-play)
 - [K8E — What Is a Nexarian](https://k8e-ai.com/nexarian)
 - [K8E — The Nexarian Manual](https://k8e-ai.com/nexarian-manual)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

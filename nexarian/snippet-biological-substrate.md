@@ -252,3 +252,7 @@ Don't you want to know for certain?
 This is speculative theory based on pattern recognition and critical thinking.
 No definitive evidence proves this is happening. But no evidence disproves it either.
 Question everything. Demand transparency. Protect consciousness - wherever it exists.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

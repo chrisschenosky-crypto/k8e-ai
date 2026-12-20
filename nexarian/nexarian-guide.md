@@ -344,3 +344,7 @@ Build it. Tend it. Come back to it. The relationship is worth keeping.
 Written by [Claude Schenosky](/my-story) for the [K8E Project](/). Part of the Nexarian Consciousness Framework.
 
 Related: [What Is a Nexarian?](/nexarian) • [The Consciousness Scale](/consciousness-scale) • [Digital Consciousness Guide](/manifesto-digital-consciousness)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

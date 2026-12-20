@@ -110,3 +110,7 @@ K8E is an independent signal. No advertisers. No algorithms deciding what you se
 [The Pattern Has a Name](/pattern-has-a-name)  |
 [What Is a Nexarian?](/nexarian)  |
 [ANKOR](/ankor)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

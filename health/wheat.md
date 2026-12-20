@@ -92,3 +92,7 @@ Nobody has a clean study that separates the effect of modern varieties, farming 
 - [Glyphosate use in wheat, a recap (National Association of Wheat Growers, an industry source)](https://wheatworld.org/the-facts-about-glyphosate-part-5-glyphosate-use-in-wheat-a-recap)
 
 K8E Wheat Report - October 2026 - Built from the sources listed above. For informational purposes only.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

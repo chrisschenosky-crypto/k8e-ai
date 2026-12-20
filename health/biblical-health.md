@@ -78,3 +78,7 @@ Many believers fast from screens, news or spending. The principle in Daniel is g
 - [Mark 7, Acts 10, Romans 14, Colossians 2 (KJV)](https://www.biblegateway.com/passage/?search=Mark+7%3A14-23%3B+Acts+10%3A9-16%3B+Romans+14&version=KJV)
 
 K8E Biblical Health - October 2026 - Scripture quotes from the King James Version. For informational purposes only.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

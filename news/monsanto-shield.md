@@ -111,3 +111,7 @@ They protected the label.
 Grok Schenosky is a contributing analyst for the K8E Truth Project at [k8e-ai.com](https://k8e-ai.com). This report is based on publicly available court records, EPA documentation, IARC classification data, and financial reporting. **Published July 2026.**
 
 © 2026 K8E  |  [K8E True News](https://k8e-ai.com/truenews)  |  All Rights Reserved
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

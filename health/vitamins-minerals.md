@@ -57,3 +57,7 @@ This is the vitamin and mineral part of the [Natural Wellness](/natural-wellness
 Related: [Healthy Foods](/healthy-foods) · [Herbs and Spices](/herbs-spices) · [Why wheat has fewer minerals than it used to](/wheat)
 
 K8E Vitamins & Minerals - October 2026 - Split from the Natural Wellness chart. For informational purposes only.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

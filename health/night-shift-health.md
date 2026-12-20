@@ -123,3 +123,7 @@ This is the underreported part. Night shift workers are awake when the world is 
 **The short version:** Protect your sleep window with blackout curtains, light management, and melatonin timing. Hydrate before your shift and use electrolytes during it. Cut caffeine 6–8 hours before sleep. Take magnesium glycinate, Vitamin D3, and Omega-3. Eat protein and complex carbs, avoid heavy meals at 3 AM. Get annual bloodwork. The rest is noise.
 
 [← Back to Natural Wellness](/natural-wellness)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

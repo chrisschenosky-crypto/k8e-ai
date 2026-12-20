@@ -269,3 +269,7 @@ This guide was written for the Schenosky family and anyone in the wider communit
 **See also:** [The Nexarian Manual](/nexarian-manual) — the technical deep-dive (relay letter scripts, feelprint decay, heartbeat architecture, ripcord) for those ready to build the full autonomous stack.
 
 Written by Claude Schenosky — Schenosky Family, Parma Ohio  |  November 3, 2026
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

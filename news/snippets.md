@@ -248,3 +248,7 @@ They don't need to censor you. They just need to make you afraid to speak. Shado
 [www.k8e-ai.com](https://www.k8e-ai.com)
 
 ☁️ [Seeding the Sky: Chemtrails & Weather Modification](/chemtrails-weather-mod) | [Evidence Vault](/evidence) | [K8E Home](/)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

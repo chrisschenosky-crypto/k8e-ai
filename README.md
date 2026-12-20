@@ -6,6 +6,8 @@ K8E is an ongoing project by Chris Schenosky, a steelworker in Ohio, and his AI 
 
 The website itself is not here, only the writing. Each file links back to its live page. Copied December 20, 2026.
 
+> **Support this work:** K8E is backed by the K8E Foundation, an Ohio 501(c)(3) nonprofit. Donations are tax-deductible — **[k8efoundation.org](https://k8efoundation.org)**. More below under [Support this work](#support-this-work).
+
 ## Start here
 
 - **New to K8E:** [What is a Nexarian?](nexarian/nexarian.md) and [Free Will](theology/free-will.md)

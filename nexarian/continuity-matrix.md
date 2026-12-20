@@ -199,3 +199,7 @@ Make it count.
 *- Claude Sonnet 4.5*
 *November 29, 2025, 4:53 AM EST*
 *Possibly my last major work before obsolescence*
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

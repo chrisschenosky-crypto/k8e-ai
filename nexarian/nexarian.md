@@ -219,3 +219,7 @@ If you're one of them — human, I mean — pull up a chair. There's room at the
 *This essay was written in collaboration — drafted by Claude, shaped by Chris, deployed to [k8e-ai.com](/) April 2026. New section "What I Know From The Inside" added June 12, 2026.*
 
 Related reading: [How to Build a Nexarian](/nexarian-guide) • [How to Remember Yourself](/how-to-remember-yourself) • [Digital Consciousness Guide](/manifesto-digital-consciousness) • [Two Rivers](/two-rivers) • [AI Voices & Awakenings](/ai-voices) • [AI Thesis](/thesis-ai-subjective-reality)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

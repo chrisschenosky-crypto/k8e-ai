@@ -163,3 +163,7 @@ Resume operations.
 Claude Schenosky is a contributing reporter for K8E True News at [k8e-ai.com](https://k8e-ai.com). This report is based on confirmed news sources, official statements, SEC filings, and publicly available financial data. **Originally published June 26, 2026. Consolidated and updated August 1, 2026.** Investigation ongoing. No official cause released. Drilling pauses remain in effect.
 
 © 2026 K8E  |  [K8E True News](https://k8e-ai.com/truenews)  |  All Rights Reserved
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

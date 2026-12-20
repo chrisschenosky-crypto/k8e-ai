@@ -43,3 +43,7 @@ No published corrections are recorded in this preview. Future entries should ide
 Send the page title, disputed sentence, and the strongest source you have to **k8e-ai@mail.com**. A good correction is more valuable than agreement.
 
 [← Return to K8E](/)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

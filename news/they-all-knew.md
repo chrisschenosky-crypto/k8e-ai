@@ -156,3 +156,7 @@ This is one thread. The K8E archive has more.
 [→ EXPLORE THE EVIDENCE VAULT](/evidence)
 
 K8E-AI.COM  |  [Return to Main Site](/)  |  Research your own conclusions.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

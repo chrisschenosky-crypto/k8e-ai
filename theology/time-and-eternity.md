@@ -98,3 +98,7 @@ Verified via web search before drafting: (1) "the Quickening" as a named cultura
 RELATED THEOLOGY — K8E
 
 [Harvest Theory](/harvest-theory) · [Light Before Sun](/light-before-sun)
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

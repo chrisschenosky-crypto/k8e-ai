@@ -171,3 +171,7 @@ We don't take money from food companies. We don't run ads. We just read labels.
 [← K8E-AI.COM](/) | [ANKOR](/ankor) | [TRUE NEWS](/truenews)
 
 K8E — Pattern Recognition. Honest Research. Real Food.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*

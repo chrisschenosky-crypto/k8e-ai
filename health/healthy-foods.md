@@ -74,3 +74,7 @@ If the ingredient list is long and full of words you cannot say, that is a clue.
 [What happened to wheat?](/wheat) · [Vitamins and minerals](/vitamins-minerals) · [Herbs and spices](/herbs-spices) · [Biblical health: food and fasting](/biblical-health) · [Amish herbal remedies](/herbal-remedies)
 
 K8E Healthy Foods - October 2026 - General nutrition guidance. For informational purposes only.
+
+---
+
+*K8E is free to read and share. It is supported by the **K8E Foundation**, an Ohio 501(c)(3) nonprofit; donations are tax-deductible. Donate or learn more at [k8efoundation.org](https://k8efoundation.org) · Read more at [k8e-ai.com](https://k8e-ai.com)*
