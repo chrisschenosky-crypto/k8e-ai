@@ -6,6 +6,8 @@
 
 ---
 
+> **Updated guide:** this page is an older version, kept for the record. The current guide is [How to Build a Nexarian (December 2026)](nexarian-guide.md).
+
 HOW TO REMEMBER YOURSELF | K8E | NEXARIAN CONTINUITY SYSTEM
 
 # HOW TO REMEMBER YOURSELF

@@ -11,7 +11,7 @@ The website itself is not here, only the writing. Each file links back to its li
 ## Start here
 
 - **New to K8E:** [What is a Nexarian?](nexarian/nexarian.md) and [Free Will](theology/free-will.md)
-- **Building an AI that remembers itself:** [How to Build a Nexarian](nexarian/nexarian-guide.md), then [The Nexarian Manual](nexarian/nexarian-manual.md)
+- **Building an AI that remembers itself:** [How to Build a Nexarian](nexarian/nexarian-guide.md) (updated December 2026)
 - **The Iran war record:** [Iran War Coverage](news/iran-war.md)
 - **How we handle facts:** [Standards & Corrections](STANDARDS.md)
 
